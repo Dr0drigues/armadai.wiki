@@ -71,9 +71,15 @@ armadai init --pack rust-dev
 
 # Full stack web development (6 agents)
 armadai init --pack fullstack
+
+# ArmadAI authoring team (4 agents + skills)
+armadai init --pack armadai-authoring
+
+# Install pack + create project config in one step
+armadai init --pack rust-dev --project
 ```
 
-List available packs with `armadai init --pack nonexistent` (shows available options on error).
+Available packs: `rust-dev`, `fullstack`, `code-analysis-rust`, `code-analysis-web`, `armadai-authoring`, `pirate-crew`. See [Starter Packs](starter-packs.md) for details.
 
 ## Verify Setup
 
@@ -101,7 +107,7 @@ providers:
 EOF
 ```
 
-For production use, see the [Providers](Providers) page for SOPS + age encrypted configuration.
+For production use, see the [Providers](providers.md) page for SOPS + age encrypted configuration.
 
 ## Run an Agent
 
@@ -132,7 +138,7 @@ Browse and manage your agent fleet visually:
 armadai tui
 ```
 
-Use `Tab`/`Shift+Tab` to switch views, `j`/`k` to navigate, `Enter` to view agent details, `:` to open the command palette, and `q` to quit.
+Use `Tab`/`Shift+Tab` to switch views (Agents, Prompts, Skills, Starters, History, Costs), `j`/`k` to navigate, `Enter` to view details, `i` to init a project from the Starters tab, `:` to open the command palette, and `q` to quit.
 
 ## Web UI
 
@@ -143,7 +149,7 @@ armadai web              # http://localhost:3000
 armadai web --port 8080  # custom port
 ```
 
-Browse agents, view execution history, and track costs from your browser. The `web` feature is enabled by default.
+Browse agents, prompts, skills and starters. View execution history and track costs. Skill detail views show reference file contents in collapsible sections. Starter detail pages include a "Download armadai.yaml" button.
 
 ## Community Registry
 
@@ -160,10 +166,47 @@ armadai registry search "security review"
 armadai registry add official/security
 ```
 
+## Discover Skills
+
+Browse and install skills from GitHub repos:
+
+```bash
+# Sync remote skill sources
+armadai skills sync
+
+# Search for skills
+armadai skills search "testing"
+
+# Install a skill
+armadai skills add anthropics/skills/webapp-testing
+
+# List installed skills
+armadai skills list
+```
+
+## IDE Support
+
+ArmadAI provides a JSON Schema for `armadai.yaml` that enables autocompletion and real-time validation in your editor.
+
+**VS Code** (with [YAML extension by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)) and **IntelliJ** — add this comment as the first line of your `armadai.yaml`:
+
+```yaml
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Dr0drigues/armadai/develop/schemas/armadai.schema.json
+```
+
+Once added, your editor will provide:
+
+- Autocompletion for all configuration keys (`agents`, `prompts`, `skills`, `sources`, `link`)
+- Inline documentation and descriptions for each field
+- Validation of required fields and allowed values (e.g. link targets: `claude`, `copilot`, `gemini`, `opencode`)
+- Type checking for agent, prompt, and skill references
+
 ## Next Steps
 
-- [Agent Format](Agent-Format) — full reference for agent Markdown files
-- [Providers](Providers) — configure API, CLI, and proxy providers
-- [Templates](Templates) — available templates and how to create your own
-- [Starter Packs](Starter-Packs) — curated agent bundles for quick setup
-- [Registry](Registry) — browsing and importing community agents
+- [Agent Format](agent-format.md) — full reference for agent Markdown files
+- [Providers](providers.md) — configure API, CLI, and proxy providers
+- [Templates](templates.md) — available templates and how to create your own
+- [Starter Packs](starter-packs.md) — curated agent bundles for quick setup
+- [Link Command](link.md) — generating native configs for AI CLI tools
+- [Skills & Prompts](skills-prompts.md) — composable prompt fragments and skills
+- [Registry](registry.md) — browsing and importing community agents

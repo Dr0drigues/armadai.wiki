@@ -105,7 +105,7 @@ Placeholders not replaced by CLI flags remain in the output file. The command li
 
 ## Creating Custom Templates
 
-Add a `.md` file to the `templates/` directory following the [agent format](Agent-Format):
+Add a `.md` file to the `templates/` directory following the [agent format](agent-format.md):
 
 ```markdown
 # {{name}}
