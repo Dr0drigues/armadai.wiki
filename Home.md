@@ -11,8 +11,7 @@ AI agent fleet orchestrator — define, manage and run specialized agents from M
 - [Orchestration](Orchestration)
 - [Providers](Providers)
 - [Registry](Registry)
-- [Skills Prompts](Skills-Prompts)
-- [Skills and Prompts](Skills-and-Prompts)
+- [Skills and Prompts](Skills-Prompts)
 - [Starter Packs](Starter-Packs)
 - [Templates](Templates)
 
