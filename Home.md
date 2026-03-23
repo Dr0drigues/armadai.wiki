@@ -4,14 +4,17 @@ AI agent fleet orchestrator — define, manage and run specialized agents from M
 
 ## Pages
 
-- [Getting Started](Getting-Started) — installation, first agent, first run
-- [Agent Format](Agent-Format) — complete reference for agent Markdown files
-- [Providers](Providers) — configuring API, CLI, and proxy providers
-- [Templates](Templates) — using and creating agent templates
-- [Starter Packs](Starter-Packs) — curated agent bundles for quick setup
-- [Link Command](Link-Command) — generating native configs for AI CLI tools
-- [Skills & Prompts](Skills-and-Prompts) — composable prompt fragments and skills
-- [Registry](Registry) — browsing and importing community agents
+- [Agent Format](Agent-Format)
+- [Getting Started](Getting-Started)
+- [Link Command](Link-Command)
+- [Link](Link)
+- [Orchestration](Orchestration)
+- [Providers](Providers)
+- [Registry](Registry)
+- [Skills Prompts](Skills-Prompts)
+- [Skills and Prompts](Skills-and-Prompts)
+- [Starter Packs](Starter-Packs)
+- [Templates](Templates)
 
 ## Quick Links
 

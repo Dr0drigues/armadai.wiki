@@ -1,5 +1,7 @@
 # Getting Started
 
+Welcome to ArmadAI — follow the steps below to get up and running.
+
 ## Installation
 
 ### Quick install (recommended)
@@ -79,7 +81,7 @@ armadai init --pack armadai-authoring
 armadai init --pack rust-dev --project
 ```
 
-Available packs: `rust-dev`, `fullstack`, `code-analysis-rust`, `code-analysis-web`, `armadai-authoring`, `pirate-crew`. See [Starter Packs](starter-packs.md) for details.
+Available packs: `rust-dev`, `fullstack`, `code-analysis-rust`, `code-analysis-web`, `armadai-authoring`, `pirate-crew`. See [Starter Packs]( Starter-Packs) for details.
 
 ## Verify Setup
 
@@ -107,7 +109,7 @@ providers:
 EOF
 ```
 
-For production use, see the [Providers](providers.md) page for SOPS + age encrypted configuration.
+For production use, see the [Providers]( Providers) page for SOPS + age encrypted configuration.
 
 ## Run an Agent
 
@@ -149,7 +151,7 @@ armadai web              # http://localhost:3000
 armadai web --port 8080  # custom port
 ```
 
-Browse agents, prompts, skills and starters. View execution history and track costs. Skill detail views show reference file contents in collapsible sections. Starter detail pages include a "Download armadai.yaml" button.
+Browse agents, prompts, skills and starters. View execution history and track costs. Skill detail views show reference file contents in collapsible sections. Starter detail pages include a "Download config.yaml" button.
 
 ## Community Registry
 
@@ -184,6 +186,42 @@ armadai skills add anthropics/skills/webapp-testing
 armadai skills list
 ```
 
+## Project Structure
+
+ArmadAI uses a `.armadai/` directory as the canonical project configuration location:
+
+```
+.armadai/
+├── config.yaml     # Project configuration (agents, prompts, skills, link targets)
+├── agents/         # Project-local agent definitions (.md files)
+├── prompts/        # Project-local prompt fragments (.md files)
+├── skills/         # Project-local skills (directories with SKILL.md)
+└── starters/       # Project-local starter packs
+```
+
+Create this structure with:
+
+```bash
+armadai init --project
+```
+
+### Legacy format
+
+The older `armadai.yaml` at the repository root is still supported for backwards compatibility. When ArmadAI detects `armadai.yaml` without a `.armadai/` directory, it prints a migration hint:
+
+```
+hint: armadai.yaml detected in /path/to/project. Consider migrating to
+.armadai/config.yaml. Run `armadai init --project` to create the new structure.
+```
+
+### Resolution order
+
+Resources (agents, prompts, skills) are resolved in this order:
+
+1. `.armadai/{type}/` — project-local (preferred)
+2. `{type}/` — legacy root-level directories
+3. `~/.config/armadai/{type}/` — user library
+
 ## IDE Support
 
 ArmadAI provides a JSON Schema for `armadai.yaml` that enables autocompletion and real-time validation in your editor.
@@ -203,10 +241,10 @@ Once added, your editor will provide:
 
 ## Next Steps
 
-- [Agent Format](agent-format.md) — full reference for agent Markdown files
-- [Providers](providers.md) — configure API, CLI, and proxy providers
-- [Templates](templates.md) — available templates and how to create your own
-- [Starter Packs](starter-packs.md) — curated agent bundles for quick setup
-- [Link Command](link.md) — generating native configs for AI CLI tools
-- [Skills & Prompts](skills-prompts.md) — composable prompt fragments and skills
-- [Registry](registry.md) — browsing and importing community agents
+- [Agent Format]( Agent-Format) — full reference for agent Markdown files
+- [Providers]( Providers) — configure API, CLI, and proxy providers
+- [Templates]( Templates) — available templates and how to create your own
+- [Starter Packs]( Starter-Packs) — curated agent bundles for quick setup
+- [Link Command]( Link) — generating native configs for AI CLI tools
+- [Skills & Prompts]( Skills-Prompts) — composable prompt fragments and skills
+- [Registry]( Registry) — browsing and importing community agents
