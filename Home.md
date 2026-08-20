@@ -13,6 +13,7 @@ AI agent fleet orchestrator — define, manage and run specialized agents from M
 - [Migration V0 To V1](Migration-V0-To-V1)
 - [Orchestration Guide](Orchestration-Guide)
 - [Orchestration](Orchestration)
+- [Policy Gate](Policy-Gate)
 - [Providers](Providers)
 - [Registry](Registry)
 - [SUMMARY](SUMMARY)

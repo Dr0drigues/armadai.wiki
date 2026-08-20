@@ -14,3 +14,4 @@
 - [Starter packs]( Starter-Packs)
 - [Migration v0 → v1](migration-v0-to-v1.md)
 - [Audit](audit.md)
+- [Policy gate](policy-gate.md)
