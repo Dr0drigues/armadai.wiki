@@ -4,6 +4,7 @@
 
 - [Getting Started]( Getting-Started)
 - [Agent format]( Agent-Format)
+- [Declarative agents](declarative-agents.md)
 - [Orchestration](orchestration-guide.md)
   - [Reference]( Orchestration)
 - [Providers]( Providers)

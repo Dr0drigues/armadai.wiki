@@ -6,6 +6,7 @@ AI agent fleet orchestrator — define, manage and run specialized agents from M
 
 - [Agent Format](Agent-Format)
 - [Audit](Audit)
+- [Declarative Agents](Declarative-Agents)
 - [Getting Started](Getting-Started)
 - [Introduction](Introduction)
 - [Link Command](Link-Command)
