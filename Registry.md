@@ -85,7 +85,7 @@ The registry works offline after the initial sync. Run `armadai registry sync` w
 
 ## See Also
 
-- [Skills & Prompts]( Skills-Prompts) — skills discovery and installation from GitHub repos
-- [Getting Started]( Getting-Started) — installation and first steps
-- [Starter Packs]( Starter-Packs) — curated agent bundles
-- [Link Command]( Link) — generating config for AI CLIs
+- [Skills & Prompts](Skills-Prompts) — skills discovery and installation from GitHub repos
+- [Getting Started](Getting-Started) — installation and first steps
+- [Starter Packs](Starter-Packs) — curated agent bundles
+- [Link Command](Link) — generating config for AI CLIs

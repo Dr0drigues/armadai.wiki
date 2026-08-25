@@ -160,7 +160,7 @@ When running `armadai link`, prompts are included in the generated config:
 
 ## See Also
 
-- [Agent Format]( Agent-Format) — agent Markdown file reference
-- [Link Command]( Link) — generating config for AI CLIs
-- [Registry]( Registry) — community agents
-- [Getting Started]( Getting-Started) — installation and first steps
+- [Agent Format](Agent-Format) — agent Markdown file reference
+- [Link Command](Link) — generating config for AI CLIs
+- [Registry](Registry) — community agents
+- [Getting Started](Getting-Started) — installation and first steps

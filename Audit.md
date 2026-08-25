@@ -104,6 +104,6 @@ When transcripts are found, the terminal output and both report formats (`--repo
 
 ## See Also
 
-- [Getting Started]( Getting-Started) — installation and first steps
-- [Agent Format]( Agent-Format) — agent Markdown file reference
-- [Migration v0 → v1](migration-v0-to-v1.md) — mentions `armadai audit` as a complement once migration off the legacy format is done
+- [Getting Started](Getting-Started) — installation and first steps
+- [Agent Format](Agent-Format) — agent Markdown file reference
+- [Migration v0 → v1](Migration-V0-To-V1) — mentions `armadai audit` as a complement once migration off the legacy format is done

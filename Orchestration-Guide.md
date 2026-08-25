@@ -205,7 +205,7 @@ the coordinator.
 **C8 — routes and tags:** instead of a fixed `agents:`/`teams:` list, resolve the participant set
 at run time via named `orchestration.routes` (select with `armadai run --route <name>`) or
 tag/stack matching (`armadai run --tags <comma-separated>`); `--dry-run` previews the resolved
-selection for free. See the [Orchestration Reference]( Orchestration) for full examples.
+selection for free. See the [Orchestration Reference](Orchestration) for full examples.
 
 ## Decision Matrix
 
@@ -496,4 +496,4 @@ For detailed technical documentation, including:
 - Automatic pattern selection algorithm
 - Internal implementation details
 
-See the [Orchestration Reference]( Orchestration).
+See the [Orchestration Reference](Orchestration).

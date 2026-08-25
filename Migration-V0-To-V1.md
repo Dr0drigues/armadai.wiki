@@ -93,7 +93,7 @@ link:
    - **Multi-agent coordination case** (the fleet was used to orchestrate
      several agents together) → an `orchestration:` block with `teams:` and
      `coordinator:` (see the
-     [orchestration guide](orchestration-guide.md)), or a team in the agent
+     [orchestration guide](Orchestration-Guide)), or a team in the agent
      library (`~/.config/armadai/agents/`).
 3. Recreate the links to your AI tools with `armadai link --target <cli>`
    (replaces `armadai fleet link`).
@@ -156,7 +156,7 @@ arguments.
 - timeout: 120
 ```
 
-See [`docs/wiki/providers.md`]( Providers) for the complete list of
+See [`docs/wiki/providers.md`](Providers) for the complete list of
 unified names (`claude`, `gemini`, `gpt`, `aider`) and their CLI/API
 mapping.
 
@@ -235,7 +235,7 @@ iterate over (`--all`).
 
 **Non-breaking, confirmed** — `src/core/project.rs`
 (`check_dotarmadai_migration_hint`) and
-[`docs/wiki/getting-started.md`](getting-started.md#legacy-format).
+[`docs/wiki/getting-started.md`](Getting-Started#legacy-format).
 Introduced in v0.7.0, this format **never removed** support for the old
 `armadai.yaml` at the project root: both coexist, with a simple
 informational message (a "hint") encouraging migration.
@@ -293,7 +293,7 @@ features:
   - **Ring** — sequential review with weighted voting;
   - **Hierarchical** — coordinator + multi-level teams, parallel
     delegation (`tokio::spawn`).
-  See the [orchestration guide](orchestration-guide.md) for full parameter
+  See the [orchestration guide](Orchestration-Guide) for full parameter
   details and pattern selection.
 - **Headless mode for CI** (`armadai run --headless --json`,
   v1.0.0-beta.3) — non-interactive execution (skips the model-update
@@ -350,6 +350,6 @@ link:
 - [ ] `armadai models check --all` / `armadai models update --all`.
 - [ ] `armadai validate` on each project/pack.
 - [ ] (optional) `armadai init --project` then migrate to `.armadai/`.
-- [ ] Re-read [the orchestration guide](orchestration-guide.md) if you were
+- [ ] Re-read [the orchestration guide](Orchestration-Guide) if you were
       using multi-agent fleets, to choose the replacement pattern
       (`blackboard`, `ring`, or `hierarchical`).

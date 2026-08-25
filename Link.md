@@ -97,6 +97,6 @@ By default, `armadai link` warns before overwriting existing files. Use `--force
 
 ## See Also
 
-- [Getting Started]( Getting-Started) — installation and first steps
-- [Agent Format]( Agent-Format) — agent Markdown file reference
-- [Skills & Prompts]( Skills-Prompts) — composable prompts and skills
+- [Getting Started](Getting-Started) — installation and first steps
+- [Agent Format](Agent-Format) — agent Markdown file reference
+- [Skills & Prompts](Skills-Prompts) — composable prompts and skills

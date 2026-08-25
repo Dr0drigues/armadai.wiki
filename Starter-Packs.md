@@ -172,7 +172,7 @@ When the binary is updated, packs are automatically re-extracted to ensure they 
 3. Add agent `.md` files in `agents/`
 4. Add prompt `.md` files in `prompts/` (optional)
 5. Add skill directories in `skills/` (optional)
-6. Follow the [Agent Format]( Agent-Format) for agent files
+6. Follow the [Agent Format](Agent-Format) for agent files
 
 ## Custom Starter Directories
 
@@ -217,7 +217,7 @@ Place starter packs in `.armadai/starters/` for project-specific starters that a
 
 ## See Also
 
-- [Getting Started]( Getting-Started) — installation and first steps
-- [Agent Format]( Agent-Format) — agent Markdown file reference
-- [Templates]( Templates) — creating agents from templates
-- [Registry]( Registry) — community agents
+- [Getting Started](Getting-Started) — installation and first steps
+- [Agent Format](Agent-Format) — agent Markdown file reference
+- [Templates](Templates) — creating agents from templates
+- [Registry](Registry) — community agents

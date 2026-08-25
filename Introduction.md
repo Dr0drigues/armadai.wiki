@@ -9,7 +9,7 @@ dashboard, a web UI, and cost tracking.
 
 ## Where to next
 
-- New here? Start with [Getting Started]( Getting-Started).
-- Writing agents? See the [Agent format]( Agent-Format).
-- Coordinating a fleet? Read the [Orchestration guide](orchestration-guide.md).
-- Upgrading? Follow [Migration v0 → v1](migration-v0-to-v1.md).
+- New here? Start with [Getting Started](Getting-Started).
+- Writing agents? See the [Agent format](Agent-Format).
+- Coordinating a fleet? Read the [Orchestration guide](Orchestration-Guide).
+- Upgrading? Follow [Migration v0 → v1](Migration-V0-To-V1).

@@ -81,7 +81,7 @@ armadai init --pack armadai-authoring
 armadai init --pack rust-dev --project
 ```
 
-Available packs: `rust-dev`, `fullstack`, `code-analysis-rust`, `code-analysis-web`, `armadai-authoring`, `pirate-crew`. See [Starter Packs]( Starter-Packs) for details.
+Available packs: `rust-dev`, `fullstack`, `code-analysis-rust`, `code-analysis-web`, `armadai-authoring`, `pirate-crew`. See [Starter Packs](Starter-Packs) for details.
 
 ## Verify Setup
 
@@ -109,7 +109,7 @@ providers:
 EOF
 ```
 
-For production use, see the [Providers]( Providers) page for SOPS + age encrypted configuration.
+For production use, see the [Providers](Providers) page for SOPS + age encrypted configuration.
 
 ## Run an Agent
 
@@ -241,10 +241,10 @@ Once added, your editor will provide:
 
 ## Next Steps
 
-- [Agent Format]( Agent-Format) — full reference for agent Markdown files
-- [Providers]( Providers) — configure API, CLI, and proxy providers
-- [Templates]( Templates) — available templates and how to create your own
-- [Starter Packs]( Starter-Packs) — curated agent bundles for quick setup
-- [Link Command]( Link) — generating native configs for AI CLI tools
-- [Skills & Prompts]( Skills-Prompts) — composable prompt fragments and skills
-- [Registry]( Registry) — browsing and importing community agents
+- [Agent Format](Agent-Format) — full reference for agent Markdown files
+- [Providers](Providers) — configure API, CLI, and proxy providers
+- [Templates](Templates) — available templates and how to create your own
+- [Starter Packs](Starter-Packs) — curated agent bundles for quick setup
+- [Link Command](Link) — generating native configs for AI CLI tools
+- [Skills & Prompts](Skills-Prompts) — composable prompt fragments and skills
+- [Registry](Registry) — browsing and importing community agents

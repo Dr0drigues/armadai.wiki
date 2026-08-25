@@ -65,7 +65,7 @@ and an agent that omits it simply has none.
 
 This is an additional input, not a replacement. `.md` agents keep working exactly as before, and a
 project can mix both: some agents declared, some written by hand, loaded together by every command
-that resolves a fleet (see the [Agent format]( Agent-Format) page for the `.md` side).
+that resolves a fleet (see the [Agent format](Agent-Format) page for the `.md` side).
 
 ## Defaults merge; lists replace, never merge
 
@@ -262,7 +262,7 @@ So: identical projection, for what both formats can actually say. Not identical 
 
 ## See also
 
-[Agent format]( Agent-Format) documents the `.md` side — required sections, the full metadata
+[Agent format](Agent-Format) documents the `.md` side — required sections, the full metadata
 table, provider types. Anything not covered here (Instructions, Output Format, Pipeline, Context,
 Triggers, Ring Config) is `.md`-only for now; a declared agent has no way to set any of them —
 `to_agent()` always resolves `context` to `None`, exactly like the other five.
