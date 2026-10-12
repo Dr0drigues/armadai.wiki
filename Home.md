@@ -10,6 +10,7 @@ Declarative agent teams — describe them once, compile them for Claude Code, Co
 - [Introduction](Introduction)
 - [Link](Link)
 - [Policy Gate](Policy-Gate)
+- [Project Format](Project-Format)
 - [Providers](Providers)
 - [Skills Prompts](Skills-Prompts)
 - [Starter Packs](Starter-Packs)
