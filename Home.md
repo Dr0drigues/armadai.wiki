@@ -5,17 +5,12 @@ AI agent fleet orchestrator — define, manage and run specialized agents from M
 ## Pages
 
 - [Agent Format](Agent-Format)
-- [Audit](Audit)
 - [Declarative Agents](Declarative-Agents)
 - [Getting Started](Getting-Started)
 - [Introduction](Introduction)
 - [Link](Link)
-- [Migration V0 To V1](Migration-V0-To-V1)
-- [Orchestration Guide](Orchestration-Guide)
-- [Orchestration](Orchestration)
 - [Policy Gate](Policy-Gate)
 - [Providers](Providers)
-- [Registry](Registry)
 - [Skills Prompts](Skills-Prompts)
 - [Starter Packs](Starter-Packs)
 - [Templates](Templates)
