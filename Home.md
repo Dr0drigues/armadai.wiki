@@ -1,6 +1,6 @@
 # ArmadAI Wiki
 
-AI agent fleet orchestrator — define, manage and run specialized agents from Markdown files.
+Declarative agent teams — describe them once, compile them for Claude Code, Codex, OpenCode and Copilot.
 
 ## Pages
 
