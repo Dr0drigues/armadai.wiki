@@ -9,6 +9,7 @@ Declarative agent teams — describe them once, compile them for Claude Code, Co
 - [Getting Started](Getting-Started)
 - [Introduction](Introduction)
 - [Link](Link)
+- [Models](Models)
 - [Policy Gate](Policy-Gate)
 - [Project Format](Project-Format)
 - [Providers](Providers)
