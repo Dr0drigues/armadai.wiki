@@ -6,6 +6,7 @@ Declarative agent teams — describe them once, compile them for Claude Code, Co
 
 - [Agent Format](Agent-Format)
 - [Declarative Agents](Declarative-Agents)
+- [Flow Status](Flow-Status)
 - [Getting Started](Getting-Started)
 - [Introduction](Introduction)
 - [Link](Link)
