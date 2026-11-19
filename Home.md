@@ -8,6 +8,7 @@ Declarative agent teams — describe them once, compile them for Claude Code, Co
 - [Declarative Agents](Declarative-Agents)
 - [Flow Status](Flow-Status)
 - [Getting Started](Getting-Started)
+- [Herdr](Herdr)
 - [Introduction](Introduction)
 - [Link](Link)
 - [Models](Models)
