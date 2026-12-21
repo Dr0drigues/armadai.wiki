@@ -16,6 +16,7 @@ Declarative agent teams — describe them once, compile them for Claude Code, Co
 - [Providers](Providers)
 - [Skills Prompts](Skills-Prompts)
 - [Starter Packs](Starter-Packs)
+- [Team Docs](Team-Docs)
 - [Templates](Templates)
 
 ## Quick Links
